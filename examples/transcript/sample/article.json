@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "title": "小岛书房的春季预算",
+  "source": "a201c1faa898e3e7a89714b8208cd75f10d456d06e120584808c447d68cfb66d",
+  "mode": "offline",
+  "status": "needs-human-review",
+  "request": "请导出这场直播的精华，保留原文依据",
+  "steps": [
+    "identify-goal",
+    "confirm-speaker",
+    "segment",
+    "select",
+    "verify"
+  ],
+  "lines": 9,
+  "eligible": 6,
+  "chunks": 3,
+  "quotes": [
+    {
+      "line": 2,
+      "at": "00:14",
+      "text": "报名有 48 人，到场有 36 人。两项统计不能相加。"
+    },
+    {
+      "line": 5,
+      "at": "01:16",
+      "text": "活动预算为 4,800 元，实际支出为 3,200 元。剩余款项暂时保留。"
+    },
+    {
+      "line": 8,
+      "at": "02:32",
+      "text": "只有场地免费且志愿者到齐，才会考虑加场。目前还没有确认。"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "transcript-review-lab",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "demo": "node src/cli.ts demo",
+    "test": "node --test test/pipeline.test.ts"
+  }
+}
